@@ -1,15 +1,19 @@
 {
   "format": 1,
-  "updated": "2026-11-27T12:00+01:00",
+  "updated": "2026-11-29T19:30+01:00",
   "sources": [
     "https://www.sportbibeln.se/skidor/varldscupen-i-langdskidor-2026-27-tavlingar-tv-tider-och-resultat/",
     "https://www.sportbibeln.se/skidor/varldscupen-i-skidskytte-2026-27-tavlingar-tv-tider-och-resultat/",
     "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Cross-Country_World_Cup",
-    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup",
+    "https://www.vm-fotboll.se/guide-sa-spelas-damlandslagets-vm-playoff-mot-skottland-1-och-5-dec/",
+    "https://www.vm-fotboll.se/svenska-fotbollslandslagets-landskamper/",
+    "https://em-fotboll.se/nar-spelar-sverige-nasta-match/"
   ],
   "sports": [
     { "id": "cross-country", "name": "Cross-country skiing", "color": "#3F8FBF" },
-    { "id": "biathlon", "name": "Biathlon", "color": "#C0803A" }
+    { "id": "biathlon", "name": "Biathlon", "color": "#C0803A" },
+    { "id": "football", "name": "Football, Sweden", "color": "#E0B020" }
   ],
   "events": [
     {
@@ -260,6 +264,55 @@
         { "id": "bi-2627-oslo-m15ms", "title": "Men 15 km mass start", "start": "2027-03-21T13:30+01:00" },
         { "id": "bi-2627-oslo-w125ms", "title": "Women 12.5 km mass start", "start": "2027-03-21T16:00+01:00" }
       ]
+    },
+    {
+      "id": "fb-2627-w-wcpo-sco", "sport": "football", "name": "Women's World Cup play-off", "kind": "national-team",
+      "venue": "Paisley", "country": "SCO", "start": "2026-12-01", "end": "2026-12-01", "channel": "SVT1 / SVT2 / SVT Play",
+      "races": [
+        { "id": "fb-2627-w-wcpo-sco-swe", "title": "Scotland – Sweden, women (1st leg)", "start": "2026-12-01T20:25+01:00" }
+      ]
+    },
+    {
+      "id": "fb-2627-w-wcpo-swe", "sport": "football", "name": "Women's World Cup play-off", "kind": "national-team",
+      "venue": "Stockholm", "country": "SWE", "start": "2026-12-05", "end": "2026-12-05", "channel": "SVT / SVT Play",
+      "races": [
+        { "id": "fb-2627-w-wcpo-swe-sco", "title": "Sweden – Scotland, women (2nd leg)", "start": "2026-12-05T16:00+01:00" }
+      ]
+    },
+    {
+      "id": "fb-2627-w-nl-feb", "sport": "football", "name": "Women's Nations League", "kind": "national-team",
+      "start": "2027-02-23", "end": "2027-03-06", "channel": "SVT / SVT Play", "note": "Opponents and dates not set yet",
+      "races": []
+    },
+    {
+      "id": "fb-2627-m-ecq-mar", "sport": "football", "name": "Men: Euro 2028 qualifiers or friendlies", "kind": "national-team",
+      "start": "2027-03-26", "end": "2027-03-30", "note": "Opponents set at the draw on 6 December",
+      "races": []
+    },
+    {
+      "id": "fb-2627-w-nl-apr", "sport": "football", "name": "Women's Nations League", "kind": "national-team",
+      "start": "2027-04-13", "end": "2027-04-24", "channel": "SVT / SVT Play", "note": "Opponents and dates not set yet",
+      "races": []
+    },
+    {
+      "id": "fb-2627-w-nl-jun", "sport": "football", "name": "Women's Nations League", "kind": "national-team",
+      "start": "2027-06-07", "end": "2027-06-15", "channel": "SVT / SVT Play", "note": "Opponents and dates not set yet",
+      "races": []
+    },
+    {
+      "id": "fb-2627-m-ecq-jun", "sport": "football", "name": "Men: Euro 2028 qualifiers or friendlies", "kind": "national-team",
+      "start": "2027-06-11", "end": "2027-06-15", "note": "Opponents set at the draw on 6 December",
+      "races": []
+    },
+    {
+      "id": "fb-2728-m-ecq-sep", "sport": "football", "name": "Men: Euro 2028 qualifiers", "kind": "national-team",
+      "start": "2027-09-23", "end": "2027-10-05", "note": "Opponents set at the draw on 6 December",
+      "races": []
+    },
+    {
+      "id": "fb-2728-m-ecq-nov", "sport": "football", "name": "Men: Euro 2028 qualifiers", "kind": "national-team",
+      "start": "2027-11-11", "end": "2027-11-16", "note": "Opponents set at the draw on 6 December",
+      "races": []
     }
   ]
 }

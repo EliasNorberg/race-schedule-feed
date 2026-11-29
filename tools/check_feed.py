@@ -14,7 +14,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 FORMAT_VERSION = 1
-KINDS = {"world-cup", "tour-de-ski", "world-championships", "olympics"}
+KINDS = {"world-cup", "tour-de-ski", "world-championships", "olympics", "national-team"}
 STATUSES = {"postponed", "cancelled"}
 TIME = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?[+-]\d{2}:\d{2}$")
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")

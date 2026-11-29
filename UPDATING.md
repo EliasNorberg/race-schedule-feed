@@ -45,5 +45,12 @@ SVT1 / SVT Play, biathlon (World Cup and World Championships) on SVT1 / SVT Play
 - IBU (biathlonworld.com): biathlon calendar, start times and changes.
 - Sportbibeln (sportbibeln.se): Swedish TV listings for sport.
 
+Football (sport `football`, kind `national-team`): Sweden's women's and men's national teams.
+Sources: Svenska Fotbollförbundet (svenskfotboll.se), UEFA and FIFA for dates, opponents and
+kick-off times; SVT, TV4 and Viaplay for channels. When a match window's opponents and times are
+published, add the matches as races to that window's event (or a new event per match with its
+venue), and drop the window's note. Add new tournaments (e.g. the 2027 Women's World Cup if
+Sweden qualifies) as new events with new ids.
+
 When sources disagree, the organiser (FIS, IBU) decides the race time and the channel decides the
 broadcast time. When it's unclear, change nothing and report it instead.
