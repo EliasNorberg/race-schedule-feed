@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-11-29T19:30+01:00",
+  "updated": "2026-11-29T19:45+01:00",
   "sources": [
     "https://www.sportbibeln.se/skidor/varldscupen-i-langdskidor-2026-27-tavlingar-tv-tider-och-resultat/",
     "https://www.sportbibeln.se/skidor/varldscupen-i-skidskytte-2026-27-tavlingar-tv-tider-och-resultat/",
@@ -13,7 +13,7 @@
   "sports": [
     { "id": "cross-country", "name": "Cross-country skiing", "color": "#3F8FBF" },
     { "id": "biathlon", "name": "Biathlon", "color": "#C0803A" },
-    { "id": "football", "name": "Football, Sweden", "color": "#E0B020" }
+    { "id": "football", "name": "Football, Sweden", "color": "#4CAF60" }
   ],
   "events": [
     {
