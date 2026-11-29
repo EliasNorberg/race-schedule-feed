@@ -1,0 +1,265 @@
+{
+  "format": 1,
+  "updated": "2026-11-27T12:00+01:00",
+  "sources": [
+    "https://www.sportbibeln.se/skidor/varldscupen-i-langdskidor-2026-27-tavlingar-tv-tider-och-resultat/",
+    "https://www.sportbibeln.se/skidor/varldscupen-i-skidskytte-2026-27-tavlingar-tv-tider-och-resultat/",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_FIS_Cross-Country_World_Cup",
+    "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup"
+  ],
+  "sports": [
+    { "id": "cross-country", "name": "Cross-country skiing", "color": "#3F8FBF" },
+    { "id": "biathlon", "name": "Biathlon", "color": "#C0803A" }
+  ],
+  "events": [
+    {
+      "id": "cc-2627-ruka", "sport": "cross-country", "name": "World Cup", "kind": "world-cup",
+      "venue": "Ruka", "country": "FIN", "start": "2026-11-27", "end": "2026-11-29", "channel": "Viaplay",
+      "races": [
+        { "id": "cc-2627-ruka-w10c", "title": "Women 10 km classic, interval start", "start": "2026-11-27T10:30+01:00" },
+        { "id": "cc-2627-ruka-m10c", "title": "Men 10 km classic, interval start", "start": "2026-11-27T13:00+01:00" },
+        { "id": "cc-2627-ruka-sprq", "title": "Sprint classic, qualification", "start": "2026-11-28T08:45+01:00" },
+        { "id": "cc-2627-ruka-sprf", "title": "Sprint classic, finals", "start": "2026-11-28T11:15+01:00" },
+        { "id": "cc-2627-ruka-m20f", "title": "Men 20 km free, mass start", "start": "2026-11-29T10:00+01:00" },
+        { "id": "cc-2627-ruka-w20f", "title": "Women 20 km free, mass start", "start": "2026-11-29T11:55+01:00" }
+      ]
+    },
+    {
+      "id": "cc-2627-trondheim", "sport": "cross-country", "name": "World Cup", "kind": "world-cup",
+      "venue": "Trondheim", "country": "NOR", "start": "2026-12-04", "end": "2026-12-06", "channel": "Viaplay",
+      "races": [
+        { "id": "cc-2627-trondheim-10c", "title": "10 km classic, interval start", "start": "2026-12-04" },
+        { "id": "cc-2627-trondheim-spr", "title": "Sprint free", "start": "2026-12-05" },
+        { "id": "cc-2627-trondheim-skiathlon", "title": "20 km skiathlon", "start": "2026-12-06" }
+      ]
+    },
+    {
+      "id": "cc-2627-davos", "sport": "cross-country", "name": "World Cup", "kind": "world-cup",
+      "venue": "Davos", "country": "SUI", "start": "2026-12-11", "end": "2026-12-13", "channel": "Viaplay",
+      "races": [
+        { "id": "cc-2627-davos-heat", "title": "5 km free, heat mass start", "start": "2026-12-11" },
+        { "id": "cc-2627-davos-spr", "title": "Sprint free", "start": "2026-12-12" },
+        { "id": "cc-2627-davos-teamspr", "title": "Team sprint free", "start": "2026-12-13" }
+      ]
+    },
+    {
+      "id": "cc-2627-tds", "sport": "cross-country", "name": "Tour de Ski", "kind": "tour-de-ski",
+      "venue": "Les Rousses, Oberstdorf, Val di Fiemme", "country": "", "start": "2027-01-01", "end": "2027-01-10", "channel": "Viaplay",
+      "races": [
+        { "id": "cc-2627-tds-1", "title": "Stage 1: sprint classic (Les Rousses)", "start": "2027-01-01" },
+        { "id": "cc-2627-tds-2", "title": "Stage 2: 20 km classic, mass start (Les Rousses)", "start": "2027-01-02" },
+        { "id": "cc-2627-tds-3", "title": "Stage 3: 15 km free, pursuit (Les Rousses)", "start": "2027-01-03" },
+        { "id": "cc-2627-tds-4", "title": "Stage 4: 15 km classic, mass start (Oberstdorf)", "start": "2027-01-05" },
+        { "id": "cc-2627-tds-5", "title": "Stage 5: 5 km free, heat mass start (Oberstdorf)", "start": "2027-01-06" },
+        { "id": "cc-2627-tds-6", "title": "Stage 6: 15 km skiathlon (Val di Fiemme)", "start": "2027-01-08" },
+        { "id": "cc-2627-tds-7", "title": "Stage 7: sprint free (Val di Fiemme)", "start": "2027-01-09" },
+        { "id": "cc-2627-tds-8", "title": "Stage 8: 10 km final climb (Val di Fiemme)", "start": "2027-01-10" }
+      ]
+    },
+    {
+      "id": "cc-2627-engadin", "sport": "cross-country", "name": "World Cup", "kind": "world-cup",
+      "venue": "Engadin", "country": "SUI", "start": "2027-01-22", "end": "2027-01-24", "channel": "Viaplay",
+      "races": [
+        { "id": "cc-2627-engadin-mixrelay", "title": "Mixed relay 4 x 5 km", "start": "2027-01-22" },
+        { "id": "cc-2627-engadin-spr", "title": "Sprint free", "start": "2027-01-23" },
+        { "id": "cc-2627-engadin-20f", "title": "20 km free, mass start", "start": "2027-01-24" }
+      ]
+    },
+    {
+      "id": "cc-2627-toblach", "sport": "cross-country", "name": "World Cup", "kind": "world-cup",
+      "venue": "Toblach", "country": "ITA", "start": "2027-01-29", "end": "2027-01-31", "channel": "Viaplay",
+      "races": [
+        { "id": "cc-2627-toblach-10f", "title": "10 km free, interval start", "start": "2027-01-29" },
+        { "id": "cc-2627-toblach-spr", "title": "Sprint free", "start": "2027-01-30" },
+        { "id": "cc-2627-toblach-20c", "title": "20 km classic, mass start", "start": "2027-01-31" }
+      ]
+    },
+    {
+      "id": "cc-2627-lahti", "sport": "cross-country", "name": "World Cup", "kind": "world-cup",
+      "venue": "Lahti", "country": "FIN", "start": "2027-02-12", "end": "2027-02-14", "channel": "Viaplay",
+      "races": [
+        { "id": "cc-2627-lahti-spr", "title": "Sprint classic", "start": "2027-02-12" },
+        { "id": "cc-2627-lahti-skiathlon", "title": "20 km skiathlon", "start": "2027-02-13" },
+        { "id": "cc-2627-lahti-10c", "title": "10 km classic, interval start", "start": "2027-02-14" }
+      ]
+    },
+    {
+      "id": "cc-2627-wsc-falun", "sport": "cross-country", "name": "World Championships", "kind": "world-championships",
+      "venue": "Falun", "country": "SWE", "start": "2027-02-24", "end": "2027-03-07",
+      "note": "The race schedule isn't published yet",
+      "races": []
+    },
+    {
+      "id": "cc-2627-oslo", "sport": "cross-country", "name": "World Cup", "kind": "world-cup",
+      "venue": "Oslo Holmenkollen", "country": "NOR", "start": "2027-03-13", "end": "2027-03-14", "channel": "Viaplay",
+      "races": [
+        { "id": "cc-2627-oslo-m50c", "title": "Men 50 km classic, mass start", "start": "2027-03-13" },
+        { "id": "cc-2627-oslo-w50c", "title": "Women 50 km classic, mass start", "start": "2027-03-14" }
+      ]
+    },
+    {
+      "id": "cc-2627-drammen", "sport": "cross-country", "name": "World Cup", "kind": "world-cup",
+      "venue": "Drammen", "country": "NOR", "start": "2027-03-16", "end": "2027-03-16", "channel": "Viaplay",
+      "races": [
+        { "id": "cc-2627-drammen-spr", "title": "Sprint classic", "start": "2027-03-16" }
+      ]
+    },
+    {
+      "id": "cc-2627-ulricehamn", "sport": "cross-country", "name": "World Cup final", "kind": "world-cup",
+      "venue": "Ulricehamn", "country": "SWE", "start": "2027-03-19", "end": "2027-03-21", "channel": "SVT1 / SVT Play",
+      "note": "Start times are preliminary",
+      "races": [
+        { "id": "cc-2627-ulricehamn-m10f", "title": "Men 10 km free, interval start", "start": "2027-03-19T11:20+01:00" },
+        { "id": "cc-2627-ulricehamn-w10f", "title": "Women 10 km free, interval start", "start": "2027-03-19T13:35+01:00" },
+        { "id": "cc-2627-ulricehamn-sprq", "title": "Sprint free, qualification", "start": "2027-03-20T10:15+01:00" },
+        { "id": "cc-2627-ulricehamn-sprf", "title": "Sprint free, finals", "start": "2027-03-20T12:45+01:00" },
+        { "id": "cc-2627-ulricehamn-m20c", "title": "Men 20 km classic, mass start", "start": "2027-03-21T12:00+01:00" },
+        { "id": "cc-2627-ulricehamn-w20c", "title": "Women 20 km classic, mass start", "start": "2027-03-21T14:30+01:00" }
+      ]
+    },
+
+    {
+      "id": "bi-2627-kontiolahti", "sport": "biathlon", "name": "World Cup", "kind": "world-cup",
+      "venue": "Kontiolahti", "country": "FIN", "start": "2026-11-26", "end": "2026-11-29", "channel": "SVT1 / SVT Play",
+      "races": [
+        { "id": "bi-2627-kontiolahti-m20i", "title": "Men 20 km individual", "start": "2026-11-26T16:15+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-11-26T16:05+01:00", "end": "2026-11-26T18:00+01:00" }] },
+        { "id": "bi-2627-kontiolahti-w15i", "title": "Women 15 km individual", "start": "2026-11-27T16:15+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-11-27T16:05+01:00", "end": "2026-11-27T18:00+01:00" }] },
+        { "id": "bi-2627-kontiolahti-smr", "title": "Single mixed relay", "start": "2026-11-28" },
+        { "id": "bi-2627-kontiolahti-mr", "title": "Mixed relay", "start": "2026-11-28" },
+        { "id": "bi-2627-kontiolahti-m10s", "title": "Men 10 km sprint", "start": "2026-11-29T13:00+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-11-29T13:00+01:00", "end": "2026-11-29T14:20+01:00" }] },
+        { "id": "bi-2627-kontiolahti-w75s", "title": "Women 7.5 km sprint", "start": "2026-11-29T16:15+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-11-29T16:15+01:00", "end": "2026-11-29T17:30+01:00" }] }
+      ]
+    },
+    {
+      "id": "bi-2627-hochfilzen", "sport": "biathlon", "name": "World Cup", "kind": "world-cup",
+      "venue": "Hochfilzen", "country": "AUT", "start": "2026-12-04", "end": "2026-12-06", "channel": "SVT1 / SVT Play",
+      "races": [
+        { "id": "bi-2627-hochfilzen-w75s", "title": "Women 7.5 km sprint", "start": "2026-12-04T11:25+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-12-04T11:15+01:00", "end": "2026-12-04T12:50+01:00" }] },
+        { "id": "bi-2627-hochfilzen-m10s", "title": "Men 10 km sprint", "start": "2026-12-04T14:15+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-12-04T14:05+01:00", "end": "2026-12-04T15:45+01:00" }] },
+        { "id": "bi-2627-hochfilzen-w10p", "title": "Women 10 km pursuit", "start": "2026-12-05T12:15+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-12-05T12:15+01:00", "end": "2026-12-05T13:00+01:00" }] },
+        { "id": "bi-2627-hochfilzen-m125p", "title": "Men 12.5 km pursuit", "start": "2026-12-05T14:30+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-12-05T14:30+01:00", "end": "2026-12-05T15:15+01:00" }] },
+        { "id": "bi-2627-hochfilzen-wr", "title": "Women 4 x 6 km relay", "start": "2026-12-06" },
+        { "id": "bi-2627-hochfilzen-mr", "title": "Men 4 x 7.5 km relay", "start": "2026-12-06" }
+      ]
+    },
+    {
+      "id": "bi-2627-grandbornand", "sport": "biathlon", "name": "World Cup", "kind": "world-cup",
+      "venue": "Annecy-Le Grand-Bornand", "country": "FRA", "start": "2026-12-10", "end": "2026-12-13", "channel": "SVT1 / SVT Play",
+      "races": [
+        { "id": "bi-2627-grandbornand-w75s", "title": "Women 7.5 km sprint", "start": "2026-12-10T14:15+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-12-10T14:05+01:00", "end": "2026-12-10T15:45+01:00" }] },
+        { "id": "bi-2627-grandbornand-m10s", "title": "Men 10 km sprint", "start": "2026-12-11T14:15+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-12-11T14:05+01:00", "end": "2026-12-11T15:40+01:00" }] },
+        { "id": "bi-2627-grandbornand-w10p", "title": "Women 10 km pursuit", "start": "2026-12-12T12:15+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-12-12T12:15+01:00", "end": "2026-12-12T13:00+01:00" }] },
+        { "id": "bi-2627-grandbornand-m125p", "title": "Men 12.5 km pursuit", "start": "2026-12-12T14:45+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-12-12T14:45+01:00", "end": "2026-12-12T15:30+01:00" }] },
+        { "id": "bi-2627-grandbornand-w125ms", "title": "Women 12.5 km mass start", "start": "2026-12-13T12:15+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-12-13T12:15+01:00", "end": "2026-12-13T13:00+01:00" }] },
+        { "id": "bi-2627-grandbornand-m15ms", "title": "Men 15 km mass start", "start": "2026-12-13T14:45+01:00",
+          "broadcasts": [{ "channel": "SVT1 / SVT Play", "start": "2026-12-13T14:45+01:00", "end": "2026-12-13T15:30+01:00" }] }
+      ]
+    },
+    {
+      "id": "bi-2627-pokljuka", "sport": "biathlon", "name": "World Cup", "kind": "world-cup",
+      "venue": "Pokljuka", "country": "SLO", "start": "2027-01-02", "end": "2027-01-03", "channel": "SVT1 / SVT Play",
+      "races": [
+        { "id": "bi-2627-pokljuka-m10s", "title": "Men 10 km sprint", "start": "2027-01-02T11:25+01:00" },
+        { "id": "bi-2627-pokljuka-w75s", "title": "Women 7.5 km sprint", "start": "2027-01-02T14:10+01:00" },
+        { "id": "bi-2627-pokljuka-relays", "title": "Women's and men's relays", "start": "2027-01-03" }
+      ]
+    },
+    {
+      "id": "bi-2627-ruhpolding", "sport": "biathlon", "name": "World Cup", "kind": "world-cup",
+      "venue": "Ruhpolding", "country": "GER", "start": "2027-01-06", "end": "2027-01-10", "channel": "SVT1 / SVT Play",
+      "races": [
+        { "id": "bi-2627-ruhpolding-w75s", "title": "Women 7.5 km sprint", "start": "2027-01-08T14:15+01:00" },
+        { "id": "bi-2627-ruhpolding-m10s", "title": "Men 10 km sprint", "start": "2027-01-09T14:30+01:00" },
+        { "id": "bi-2627-ruhpolding-w10p", "title": "Women 10 km pursuit", "start": "2027-01-10T12:00+01:00" },
+        { "id": "bi-2627-ruhpolding-m125p", "title": "Men 12.5 km pursuit", "start": "2027-01-10T14:45+01:00" }
+      ]
+    },
+    {
+      "id": "bi-2627-antholz", "sport": "biathlon", "name": "World Cup", "kind": "world-cup",
+      "venue": "Antholz-Anterselva", "country": "ITA", "start": "2027-01-14", "end": "2027-01-17", "channel": "SVT1 / SVT Play",
+      "races": [
+        { "id": "bi-2627-antholz-m20i", "title": "Men 20 km individual", "start": "2027-01-14T14:15+01:00" },
+        { "id": "bi-2627-antholz-w15i", "title": "Women 15 km individual", "start": "2027-01-15T14:15+01:00" },
+        { "id": "bi-2627-antholz-smr", "title": "Single mixed relay", "start": "2027-01-16" },
+        { "id": "bi-2627-antholz-mr", "title": "Mixed relay", "start": "2027-01-16" },
+        { "id": "bi-2627-antholz-m15ms", "title": "Men 15 km mass start", "start": "2027-01-17T12:45+01:00" },
+        { "id": "bi-2627-antholz-w125ms", "title": "Women 12.5 km mass start", "start": "2027-01-17T15:00+01:00" }
+      ]
+    },
+    {
+      "id": "bi-2627-novemesto", "sport": "biathlon", "name": "World Cup", "kind": "world-cup",
+      "venue": "Nove Mesto na Morave", "country": "CZE", "start": "2027-01-21", "end": "2027-01-24", "channel": "SVT1 / SVT Play",
+      "races": [
+        { "id": "bi-2627-novemesto-w75s", "title": "Women 7.5 km sprint", "start": "2027-01-21T16:30+01:00" },
+        { "id": "bi-2627-novemesto-m10s", "title": "Men 10 km sprint", "start": "2027-01-22T16:30+01:00" },
+        { "id": "bi-2627-novemesto-w125ms", "title": "Women 12.5 km mass start", "start": "2027-01-23T14:45+01:00" },
+        { "id": "bi-2627-novemesto-m15ms", "title": "Men 15 km mass start", "start": "2027-01-24T17:10+01:00" }
+      ]
+    },
+    {
+      "id": "bi-2627-wch-otepaa", "sport": "biathlon", "name": "World Championships", "kind": "world-championships",
+      "venue": "Otepää", "country": "EST", "start": "2027-02-10", "end": "2027-02-21", "channel": "SVT1 / SVT Play",
+      "note": "Start times aren't published yet",
+      "races": [
+        { "id": "bi-2627-wch-mr", "title": "Mixed relay", "start": "2027-02-10" },
+        { "id": "bi-2627-wch-m10s", "title": "Men 10 km sprint", "start": "2027-02-12" },
+        { "id": "bi-2627-wch-w75s", "title": "Women 7.5 km sprint", "start": "2027-02-13" },
+        { "id": "bi-2627-wch-m125p", "title": "Men 12.5 km pursuit", "start": "2027-02-14" },
+        { "id": "bi-2627-wch-w10p", "title": "Women 10 km pursuit", "start": "2027-02-14" },
+        { "id": "bi-2627-wch-smr", "title": "Single mixed relay", "start": "2027-02-16" },
+        { "id": "bi-2627-wch-m20i", "title": "Men 20 km individual", "start": "2027-02-17" },
+        { "id": "bi-2627-wch-w15i", "title": "Women 15 km individual", "start": "2027-02-18" },
+        { "id": "bi-2627-wch-m15ms", "title": "Men 15 km mass start", "start": "2027-02-21" },
+        { "id": "bi-2627-wch-w125ms", "title": "Women 12.5 km mass start", "start": "2027-02-21" }
+      ]
+    },
+    {
+      "id": "bi-2627-oberhof", "sport": "biathlon", "name": "World Cup", "kind": "world-cup",
+      "venue": "Oberhof", "country": "GER", "start": "2027-03-04", "end": "2027-03-07", "channel": "SVT1 / SVT Play",
+      "races": [
+        { "id": "bi-2627-oberhof-m10s", "title": "Men 10 km sprint", "start": "2027-03-04T14:45+01:00" },
+        { "id": "bi-2627-oberhof-w75s", "title": "Women 7.5 km sprint", "start": "2027-03-05T14:10+01:00" },
+        { "id": "bi-2627-oberhof-m125p", "title": "Men 12.5 km pursuit", "start": "2027-03-06T13:45+01:00" },
+        { "id": "bi-2627-oberhof-w10p", "title": "Women 10 km pursuit", "start": "2027-03-06T16:00+01:00" },
+        { "id": "bi-2627-oberhof-relays", "title": "Women's and men's relays", "start": "2027-03-07" }
+      ]
+    },
+    {
+      "id": "bi-2627-ostersund", "sport": "biathlon", "name": "World Cup", "kind": "world-cup",
+      "venue": "Östersund", "country": "SWE", "start": "2027-03-11", "end": "2027-03-14", "channel": "SVT1 / SVT Play",
+      "races": [
+        { "id": "bi-2627-ostersund-w15i", "title": "Women 15 km individual", "start": "2027-03-11T16:10+01:00" },
+        { "id": "bi-2627-ostersund-m20i", "title": "Men 20 km individual", "start": "2027-03-12T16:10+01:00" },
+        { "id": "bi-2627-ostersund-smr", "title": "Single mixed relay", "start": "2027-03-13" },
+        { "id": "bi-2627-ostersund-mr", "title": "Mixed relay", "start": "2027-03-13" },
+        { "id": "bi-2627-ostersund-w125ms", "title": "Women 12.5 km mass start", "start": "2027-03-14T14:30+01:00" },
+        { "id": "bi-2627-ostersund-m15ms", "title": "Men 15 km mass start", "start": "2027-03-14T17:10+01:00" }
+      ]
+    },
+    {
+      "id": "bi-2627-oslo", "sport": "biathlon", "name": "World Cup final", "kind": "world-cup",
+      "venue": "Oslo Holmenkollen", "country": "NOR", "start": "2027-03-18", "end": "2027-03-21", "channel": "SVT1 / SVT Play",
+      "races": [
+        { "id": "bi-2627-oslo-m10s", "title": "Men 10 km sprint", "start": "2027-03-18T16:30+01:00" },
+        { "id": "bi-2627-oslo-w75s", "title": "Women 7.5 km sprint", "start": "2027-03-19T16:30+01:00" },
+        { "id": "bi-2627-oslo-m125p", "title": "Men 12.5 km pursuit", "start": "2027-03-20T14:45+01:00" },
+        { "id": "bi-2627-oslo-w10p", "title": "Women 10 km pursuit", "start": "2027-03-20T17:00+01:00" },
+        { "id": "bi-2627-oslo-m15ms", "title": "Men 15 km mass start", "start": "2027-03-21T13:30+01:00" },
+        { "id": "bi-2627-oslo-w125ms", "title": "Women 12.5 km mass start", "start": "2027-03-21T16:00+01:00" }
+      ]
+    }
+  ]
+}
