@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-11-29T19:45+01:00",
+  "updated": "2026-12-01T19:46+01:00",
   "sources": [
     "https://www.sportbibeln.se/skidor/varldscupen-i-langdskidor-2026-27-tavlingar-tv-tider-och-resultat/",
     "https://www.sportbibeln.se/skidor/varldscupen-i-skidskytte-2026-27-tavlingar-tv-tider-och-resultat/",
@@ -8,7 +8,9 @@
     "https://en.wikipedia.org/wiki/2026%E2%80%9327_Biathlon_World_Cup",
     "https://www.vm-fotboll.se/guide-sa-spelas-damlandslagets-vm-playoff-mot-skottland-1-och-5-dec/",
     "https://www.vm-fotboll.se/svenska-fotbollslandslagets-landskamper/",
-    "https://em-fotboll.se/nar-spelar-sverige-nasta-match/"
+    "https://em-fotboll.se/nar-spelar-sverige-nasta-match/",
+    "https://www.tvmatchen.nu/sport/fotboll/sverige-skottland-playoff-vm-2026/",
+    "https://hurbra.se/sverige-skottland-vm-playoff-2026/"
   ],
   "sports": [
     { "id": "cross-country", "name": "Cross-country skiing", "color": "#3F8FBF" },
@@ -269,14 +271,24 @@
       "id": "fb-2627-w-wcpo-sco", "sport": "football", "name": "Women's World Cup play-off", "kind": "national-team",
       "venue": "Paisley", "country": "SCO", "start": "2026-12-01", "end": "2026-12-01", "channel": "SVT1 / SVT2 / SVT Play",
       "races": [
-        { "id": "fb-2627-w-wcpo-sco-swe", "title": "Scotland – Sweden, women (1st leg)", "start": "2026-12-01T20:25+01:00" }
+        { "id": "fb-2627-w-wcpo-sco-swe", "title": "Scotland – Sweden, women (1st leg)", "start": "2026-12-01T20:25+01:00",
+          "broadcasts": [
+            { "channel": "SVT2", "start": "2026-12-01T20:00+01:00", "end": "2026-12-01T20:50+01:00" },
+            { "channel": "SVT1", "start": "2026-12-01T20:50+01:00", "end": "2026-12-01T22:45+01:00" },
+            { "channel": "SVT Play", "start": "2026-12-01T20:00+01:00" }
+          ] }
       ]
     },
     {
       "id": "fb-2627-w-wcpo-swe", "sport": "football", "name": "Women's World Cup play-off", "kind": "national-team",
       "venue": "Stockholm", "country": "SWE", "start": "2026-12-05", "end": "2026-12-05", "channel": "SVT / SVT Play",
       "races": [
-        { "id": "fb-2627-w-wcpo-swe-sco", "title": "Sweden – Scotland, women (2nd leg)", "start": "2026-12-05T16:00+01:00" }
+        { "id": "fb-2627-w-wcpo-swe-sco", "title": "Sweden – Scotland, women (2nd leg)", "start": "2026-12-05T16:00+01:00",
+          "broadcasts": [
+            { "channel": "SVT1", "start": "2026-12-05T15:30+01:00", "end": "2026-12-05T17:50+01:00" },
+            { "channel": "SVT2", "start": "2026-12-05T17:50+01:00", "end": "2026-12-05T18:30+01:00" },
+            { "channel": "SVT Play", "start": "2026-12-05T15:30+01:00" }
+          ] }
       ]
     },
     {
